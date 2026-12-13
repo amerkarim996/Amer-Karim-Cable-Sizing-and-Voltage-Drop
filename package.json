@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-cable-sizing-and-voltage-drop",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
